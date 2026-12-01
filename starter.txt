@@ -1,0 +1,2 @@
+Revisiting and learning a bit more about Git and version control through examples and some technical English.
+
