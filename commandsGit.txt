@@ -1,10 +1,11 @@
-*Before Git config*
+01/12/2026
+*Before Git config* > Update 02/12/2026: First, we need to configure Git.
 Config the branch use proyect:
  ?? default main
 
 Config user email and user name:
  git config --global user.email "user@email.com"
- git config --global user.name
+ git config --global user.name > Update 02/12/2026: git config --global user.name "name account"
 
 Commands uses local: Execute commands is important in proyect folder
  git init -> local Initializing Git in this project folder.
@@ -13,3 +14,10 @@ Commands uses local: Execute commands is important in proyect folder
  git add . -> local More of one file.
  git commit -m -> local If be sure, next can done of the version control with system Git. Important -m is a commentary about commit.
  git reset HEAD <file> -> local Change state file of stage to before status for example command add. With the command Commit i don't know yet.
+ git log -> local Show list the change history of commit. (view 01/12/2026) Update 02/12/2026
+ git checkout . -> local Back to the previus version before changes with commit. (view 01/12/2026) Update 02/12/2026
+ git checkout <hash > -> back to the old version using somes command git log for get information to commits and specific hash. (view 01/12/2026) Update 02/12/2026
+ 
+
+
+
